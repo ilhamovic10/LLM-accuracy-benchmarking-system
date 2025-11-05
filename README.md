@@ -1,4 +1,4 @@
-# Prompt Accuracy Benchmarking Project
+# Prompt Accuracy Benchmarking Project by Elham_1x0
 
 A comprehensive Python-based validation system to compare ChatGPT vs Claude responses using predefined truth datasets.
 
@@ -399,7 +399,7 @@ MIT License - feel free to use in your projects!
 
 For issues, questions, or suggestions:
 - Open an issue on GitHub
-- Email: your.email@example.com
+- Email: ilhami.hanafiah@gmail.com
 
 ---
 
